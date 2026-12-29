@@ -1,2 +1,27 @@
 
 /* Your CSS Code here. */
+table {
+            border-collapse: collapse;
+            width: 550px;
+            font-family: Arial, sans-serif;
+            font-size: 14px;
+        }
+
+        th, td {
+            border: 1px solid black;
+            padding: 3px;
+            text-align: left;
+        }
+
+        thead {
+            background-color: #bd5151;
+            color: white;
+        }
+
+        tbody tr:nth-child(odd) {
+            background-color: #d99b9b;
+        }
+
+        tbody tr:nth-child(even) {
+            background-color: #f2dada;
+        }
